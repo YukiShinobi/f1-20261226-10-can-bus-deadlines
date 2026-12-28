@@ -1,0 +1,8 @@
+{
+  "bitrate_bps": 500000,
+  "frames": [
+    {"id": 16, "data_bytes": 8, "period_us": 1000, "deadline_us": 500},
+    {"id": 64, "data_bytes": 8, "period_us": 2000, "deadline_us": 750},
+    {"id": 512, "data_bytes": 8, "period_us": 5000, "deadline_us": 1200}
+  ]
+}
